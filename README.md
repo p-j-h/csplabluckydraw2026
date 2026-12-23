@@ -1,3 +1,3 @@
-# csplab lucky draw (2026)
+# CSP Lab. lucky draw (2026)
 
 ## Claude Slop~
