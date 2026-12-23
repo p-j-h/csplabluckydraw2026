@@ -1,1 +1,3 @@
-# csplabluckydraw2026
+# csplab lucky draw (2026)
+
+## Claude Slop~
